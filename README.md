@@ -35,7 +35,7 @@ Skinned, dockable windows, a real playlist editor, MilkDrop-style visuals, synce
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [Soranix-x64.exe](../../releases) | Run installer → launch Soranix |
+| **Windows x64** | [Soranix-x64.7z](../../releases) | Run installer → launch Soranix |
 | **Linux x64** | [Soranix-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 | **macOS Apple Silicon** | [Soranix-macOS-arm64.dmg](../../releases) | Open DMG → drag to Applications |
 
